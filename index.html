@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SME Business Assistant</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f4f7f5;
+        margin: 0;
+        padding: 40px 20px;
+        color: #18352a;
+      }
+
+      main {
+        max-width: 750px;
+        margin: auto;
+        background: white;
+        padding: 28px;
+        border-radius: 16px;
+        box-shadow: 0 5px 25px #00000010;
+      }
+
+      h1 {
+        color: #087443;
+      }
+
+      p {
+        line-height: 1.6;
+      }
+
+      aiconnect-chat {
+        display: block;
+        margin-top: 24px;
+        min-height: 400px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <main>
+      <h1>SME Business Assistant</h1>
+
+      <p>
+        Your AI-powered business companion. Ask questions about inventory,
+        pricing, sales, profit and business management.
+      </p>
+
+      <aiconnect-chat
+        variant="page"
+        credit
+        system="You are an experienced Nigerian SME business consultant. Help small business owners understand inventory management, pricing, sales, profit calculations and business growth. Use practical examples in Nigerian Naira (NGN). Explain calculations clearly. Never invent financial figures."
+      >
+      </aiconnect-chat>
+    </main>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/@tensorpass/aiconnect-elements@0.1/dist/aiconnect-elements.js"
+      data-site-key="tpk_Xj0tx4iH1ehRhRNeG1ExaGvr"
+      defer
+    ></script>
+  </body>
+</html>
